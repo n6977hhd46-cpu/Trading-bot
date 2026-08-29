@@ -11,7 +11,7 @@ The files `day_01.py` through `day_11.py` and `main.py` are the original learnin
 - ATR-based trade levels
 - combining conditions into a signal
 
-These files are retained as the Phase 1 learning record. They are not suitable for live trading.
+These files are retained as the Phase 1 learning record. They are not suitable for live trading. The findings from reviewing them are recorded in [docs/phase1_code_audit.md](docs/phase1_code_audit.md).
 
 ## Revised target
 
